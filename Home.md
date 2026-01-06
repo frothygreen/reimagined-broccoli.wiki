@@ -1,4 +1,4 @@
-# Welcome to the reimagined-broccoli wiki!
+# Welcome to the Reimagined-Broccoli wiki!
 
 ## About
 
